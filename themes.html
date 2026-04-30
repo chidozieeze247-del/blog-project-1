@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Themes - Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .themes-hero {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(rgba(10,60,65,0.8), rgba(10,60,65,0.8)),
+                  url('./asset/images/themes-bg.jpg') center/cover no-repeat;
+      animation: bgShift 12s ease-in-out infinite alternate;
+    }
+    @keyframes bgShift {
+      from { background-position: center top; }
+      to { background-position: center bottom; }
+    }
+
+    .themes-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    .themes-hero p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .themes-showcase {
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .theme-card {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      background: #fff;
+      transition: transform .3s ease;
+    }
+
+    .theme-card:hover { transform: translateY(-8px); }
+
+    .theme-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .theme-card h3 {
+      padding: 15px;
+      font-size: 1.2rem;
+      color: #0f6b74;
+    }
+
+    .theme-card p {
+      padding: 0 15px 20px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <section class="themes-hero">
+    <div>
+      <h1>Beautiful, Ready-to-Use Themes</h1>
+      <p>Pick from our collection of responsive, AI-crafted themes built for marketers and creators.</p>
+    </div>
+  </section>
+
+  <section class="themes-showcase">
+    <div class="theme-card">
+      <img src="./asset/images/theme1.jpg" alt="Theme 1">
+      <h3>Modern Business</h3>
+      <p>Clean design for corporate and startups focused on conversion.</p>
+    </div>
+    <div class="theme-card">
+      <img src="./asset/images/theme2.jpg" alt="Theme 2">
+      <h3>Creative Portfolio</h3>
+      <p>Showcase your projects with a vibrant, elegant portfolio layout.</p>
+    </div>
+    <div class="theme-card">
+      <img src="./asset/images/theme3.jpg" alt="Theme 3">
+      <h3>AI Startup</h3>
+      <p>Tech-oriented theme optimized for AI and SaaS products.</p>
+    </div>
+  </section>
+</body>
+</html>

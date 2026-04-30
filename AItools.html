@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tools - Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+
+    .ai-hero {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .ai-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(22, 138, 151, 0.9), rgba(15, 107, 116, 0.9)),
+                  url('./asset/images/ai-bg1.jpg') center/cover no-repeat;
+      animation: aiBgChange 20s infinite alternate ease-in-out;
+      z-index: 0;
+      filter: brightness(0.85);
+    }
+
+    .ai-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 850px;
+      padding: 0 20px;
+      animation: fadeInUp 1.8s ease-out;
+    }
+
+    .ai-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .ai-hero p {
+      font-size: 1.15rem;
+      max-width: 600px;
+      margin: 0 auto 25px;
+      opacity: 0.95;
+      line-height: 1.6;
+    }
+
+    .ai-hero a {
+      background: #fff;
+      color: #168a97;
+      padding: 12px 32px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .ai-hero a:hover {
+      background: #168a97;
+      color: #fff;
+    }
+
+    @keyframes aiBgChange {
+      0% {
+        background-image: linear-gradient(135deg, rgba(22, 138, 151, 0.9), rgba(15, 107, 116, 0.9)),
+                          url('./asset/images/ai-bg1.jpg');
+      }
+      50% {
+        background-image: linear-gradient(135deg, rgba(15, 107, 116, 0.9), rgba(22, 138, 151, 0.9)),
+                          url('./asset/images/ai-bg2.jpg');
+      }
+      100% {
+        background-image: linear-gradient(135deg, rgba(22, 138, 151, 0.9), rgba(12, 85, 92, 0.9)),
+                          url('./asset/images/ai-bg3.jpg');
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+
+    .ai-tools-section {
+      padding: 80px 8%;
+      background: #f9fafb;
+      text-align: center;
+    }
+
+    .ai-tools-section h2 {
+      font-size: 2.2rem;
+      color: #168a97;
+      margin-bottom: 40px;
+      font-weight: 700;
+      position: relative;
+    }
+
+    .ai-tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 35px;
+    }
+
+    .ai-tool-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ai-tool-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(22, 138, 151, 0.05), rgba(15, 107, 116, 0.05));
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .ai-tool-card:hover::before {
+      opacity: 1;
+    }
+
+/*     .ai-tool-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    } */
+
+    .ai-tool-card img {
+      width: 70px;
+      margin-bottom: 20px;
+      transition: transform 0.3s;
+    }
+
+    .ai-tool-card:hover img {
+      transform: rotate(5deg) scale(1.1);
+    }
+
+    .ai-tool-card h3 {
+      color: #0f6b74;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .ai-tool-card p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .ai-tool-card a {
+      color: #168a97;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .ai-tool-card a:hover {
+      text-decoration: underline;
+    }
+
+
+    .ai-cta {
+      background: linear-gradient(to right, #168a97, #0f6b74);
+      color: #fff;
+      text-align: center;
+      padding: 80px 8%;
+    }
+
+    .ai-cta h2 {
+      font-size: 2.3rem;
+      margin-bottom: 15px;
+    }
+
+    .ai-cta p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    .ai-cta a {
+      background: #fff;
+      color: #168a97;
+      padding: 12px 32px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .ai-cta a:hover {
+      background: #0f6b74;
+      color: #fff;
+    }
+
+   
+    footer {
+      background: #fff;
+      color: #555;
+      text-align: center;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: #168a97;
+      font-weight: 500;
+    }
+  </style>
+</head>
+
+<body>
+
+     <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="products.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+
+  <section class="ai-hero">
+    <div class="ai-hero-content">
+      <h1>Next-Gen AI Tools for Smarter Marketing</h1>
+      <p>Explore advanced artificial intelligence solutions designed to automate, optimize, and amplify your business growth.</p>
+      <a href="#tools">Explore Tools</a>
+    </div>
+  </section>
+
+
+  <section id="tools" class="ai-tools-section">
+    <h2>Our AI-Powered Solutions</h2>
+    <div class="ai-tools-grid">
+      <div class="ai-tool-card">
+        <img src="./asset/images/ai-content.png" alt="AI Writer">
+        <h3>AI Content Generator</h3>
+        <p>Create persuasive copy and marketing content in seconds with natural language AI.</p>
+        <a href="#">Learn More →</a>
+      </div>
+
+      <div class="ai-tool-card">
+        <img src="./asset/images/ai-chat.png" alt="AI Chatbot">
+        <h3>AI Chat Assistant</h3>
+        <p>Enhance customer support and engagement with intelligent, automated chat systems.</p>
+        <a href="#">Learn More →</a>
+      </div>
+
+      <div class="ai-tool-card">
+        <img src="./asset/images/ai-analytics.png" alt="AI Analytics">
+        <h3>Predictive Analytics</h3>
+        <p>Use AI to forecast trends and optimize decisions with real-time data insights.</p>
+        <a href="#">Learn More →</a>
+      </div>
+
+      <div class="ai-tool-card">
+        <img src="./asset/images/ai-design.png" alt="AI Design">
+        <h3>AI Design Studio</h3>
+        <p>Generate brand visuals, graphics, and creative concepts in seconds using AI design.</p>
+        <a href="#">Learn More →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="ai-cta">
+    <h2>Empower Your Business with AI</h2>
+    <p>Leverage the future of automation. Join thousands of companies accelerating growth with Digital Signature’s AI tools.</p>
+    <a href="started.html">Get Started</a>
+  </section>
+
+<footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/profile.php?id=61582054182684"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/dsig_nature?s=21"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/dsig_nature?igsh=MWp2MnhubjhsY3lqaA=="><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/login"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

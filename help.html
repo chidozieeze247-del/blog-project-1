@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help Center - Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  /> 
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #222;
+      background-color: #f9fafb;
+    }
+
+
+    .help-hero {
+      background: linear-gradient(rgba(22, 138, 151, 0.9), rgba(15, 107, 116, 0.85)),
+      url('./asset/images/support\ services.jpeg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      align-items: center;
+      min-height: 100vh;
+      justify-content: center;
+      align-content: center;
+      padding: 120px 20px  140px;
+      animation: move 5s ease-in-out infinite alternate;
+    }
+
+    @keyframes move{
+        0%{
+            background-position:  center top;
+        }
+        100%{
+            background-position: center left right;
+        }
+    }
+
+    .help-hero h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .help-hero p {
+      font-size: 1.1rem;
+      opacity: 0.95;
+      margin-bottom: 30px;
+    }
+
+    .help-search {
+      display: flex;
+      justify-content: center;
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 50px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .help-search input {
+      flex: 1;
+      padding: 15px 20px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    .help-search button {
+      background: #168a97;
+      color: #fff;
+      border: none;
+      padding: 15px 25px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .help-search button:hover {
+      background: #0f6b74;
+    }
+
+
+    .faq-section {
+      padding: 80px 10%;
+      background: #fff;
+    }
+
+    .faq-section h2 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2rem;
+      color: #168a97;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .faq-card {
+      background: #f3f8f9;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .faq-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .faq-card h3 {
+      font-size: 1.2rem;
+      color: #0f6b74;
+      margin-bottom: 10px;
+    }
+
+    .faq-card p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+
+    .contact-support {
+      padding: 80px 10%;
+      background: #168a97;
+      color: #fff;
+      text-align: center;
+    }
+
+    .contact-support h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .contact-support p {
+      max-width: 600px;
+      margin: 0 auto 40px;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+
+    .contact-form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #168a97;
+    }
+
+    .contact-form button {
+      background: #168a97;
+      color: #fff;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #0f6b74;
+    }
+
+    footer {
+      background: #0f6b74;
+      color: #e5f4f5;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+
+     <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="products.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+
+  <section class="help-hero">
+    <h1>How Can We Help You?</h1>
+    <p>Find answers, explore FAQs, or contact our support team directly.</p>
+
+    <div class="help-search">
+      <input type="text" placeholder="Search for help topics..." />
+      <button><i class="fa fa-search"></i> Search</button>
+    </div>
+  </section>
+
+
+  <section class="faq-section">
+    <h2>Popular Topics</h2>
+    <div class="faq-grid">
+      <div class="faq-card">
+        <h3>How do I create an account?</h3>
+        <p>Simply click on “Get Started” and fill out your details to register. You’ll receive a confirmation email instantly.</p>
+      </div>
+      <div class="faq-card">
+        <h3>How do I find a product?</h3>
+        <p>You can easily find a product by using the search bar at the top of the page.</p>
+      </div>
+      <div class="faq-card">
+        <h3>How do I reset my password?</h3>
+        <p>Go to the login page and click “Forgot Password.” Follow the email instructions to reset your credentials.</p>
+      </div>
+      <div class="faq-card">
+        <h3>How can I contact support?</h3>
+        <p>You can fill out the form below or email us directly at <strong>support@digitalsignature.ai</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="contact-support">
+    <h2>Still Need Help?</h2>
+    <p>Our support team is available 24/7 to assist you with any questions or technical issues you might have.</p>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Full Name" required />
+      <input type="email" placeholder="Your Email Address" required />
+      <textarea rows="4" placeholder="Describe your issue..." required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      menuToggle.innerHTML = navLinks.classList.contains("active")
+        ? '<i class="fa fa-times"></i>'
+        : '<i class="fa fa-bars"></i>';
+    });
+  </script>
+
+</body>
+</html>

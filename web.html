@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+    <style>
+.webdesign-hero {
+  background: linear-gradient(rgba(15, 107, 116, 0.85), rgba(15, 107, 116, 0.85)),
+              url('./asset/images/web\ desin\ image.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 140px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+
+}
+.webdesign-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  animation: bgChange 18s infinite alternate ease-in-out, bgZoomRotate 10s infinite linear;
+  z-index: 0;
+  filter: brightness(0.8);
+  transition: all 1s ease;
+}
+.webdesign-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 107, 116, 0.6);
+  z-index: 1;
+}
+.webdesign-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+.webdesign-hero h1 {
+  font-size: 2.8rem;
+  max-width: 700px;
+  margin-bottom: 15px;
+}
+.webdesign-hero p {
+  max-width: 650px;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-inline: auto;
+  
+}
+
+.hero-btn {
+  background: #fff;
+  color: #168a97;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.hero-btn:hover {
+  background: #168a97;
+  color: #fff;
+}
+.webdesign-services {
+  padding: 100px 8%;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #168a97;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  color: #666;
+  margin-bottom: 50px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card i {
+  font-size: 2rem;
+  color: #168a97;
+  margin-bottom: 20px;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+
+}
+.webdesign-cta {
+  background: linear-gradient(to right, #168a97, #0f6b74);
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.webdesign-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.cta-btn {
+  background: #fff;
+  color: #168a97;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+.cta-btn:hover {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.fade-in.delay-1 { animation-delay: 0.2s; }
+.fade-in.delay-2 { animation-delay: 0.4s; }
+.fade-in.delay-3 { animation-delay: 0.6s; }
+.fade-in.delay-4 { animation-delay: 0.8s; }
+.fade-in.delay-5 { animation-delay: 1s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes bgChange {
+  0% {
+    background-image: url('./asset/images/web\ desin\ 1.jpg');
+  }
+  33% {
+    background-image: url('./asset/images/web\ design\ 2.jpg');
+  }
+  66% {
+    background-image: url('./asset/images/web\ design\ 3.jpg');
+  }
+  100% {
+    background-image: url('./asset/images/web\ design\ 4.jpg');
+  }
+}
+
+
+@keyframes bgZoomRotate {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.05) rotate(1deg);
+  }
+  100% {
+    transform: scale(1) rotate(-1deg);
+  }
+}
+
+    </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="products.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+  </header>
+
+<section class="webdesign-hero">
+  <div class="webdesign-hero-content">
+    <h1>Crafting Digital Experiences That Inspire</h1>
+    <p>At Digital Signature, we create stunning, responsive, and user-centered websites that drive engagement and growth for your brand.</p>
+    <a href="#services" class="hero-btn">Explore Our Services</a>
+  </div>
+</section>
+
+
+<section class="webdesign-services" id="services">
+  <h2 class="section-title">Our Web Design Services</h2>
+  <p class="section-subtitle">From concept to launch — we bring creativity, strategy, and technology together.</p>
+
+  <div class="services-grid">
+    <div class="service-card fade-in">
+      <i class="fa fa-laptop-code"></i>
+      <h3>Responsive Design</h3>
+      <p>Flawless experiences on every device — mobile, tablet, or desktop.</p>
+    </div>
+
+    <div class="service-card fade-in delay-1">
+      <i class="fa fa-paint-brush"></i>
+      <h3>UI/UX Design</h3>
+      <p>Intuitive and beautiful interfaces built around user experience.</p>
+    </div>
+
+    <div class="service-card fade-in delay-2">
+      <i class="fa fa-shopping-cart"></i>
+      <h3>E-Commerce Websites</h3>
+      <p>Custom online stores optimized for conversions and scalability.</p>
+    </div>
+
+    <div class="service-card fade-in delay-3">
+      <i class="fa fa-bolt"></i>
+      <h3>Performance Optimization</h3>
+      <p>Lightning-fast websites with strong SEO and minimal load times.</p>
+    </div>
+
+    <div class="service-card fade-in delay-4">
+      <i class="fa fa-search"></i>
+      <h3>SEO Integration</h3>
+      <p>Built-in SEO strategies to boost visibility and reach.</p>
+    </div>
+
+    <div class="service-card fade-in delay-5">
+      <i class="fa fa-lock"></i>
+      <h3>Security & Maintenance</h3>
+      <p>Keeping your site secure, stable, and up to date 24/7.</p>
+    </div>
+  </div>
+</section>
+
+<section class="webdesign-cta">
+  <h2>Let’s Build Something Beautiful Together</h2>
+  <p>Partner with Digital Signature to elevate your brand online — through design that connects and converts.</p>
+  <a href="get-started.html" class="cta-btn">Start Your Project</a>
+</section>
+
+<footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/profile.php?id=61582054182684"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/dsig_nature?s=21"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/dsig_nature?igsh=MWp2MnhubjhsY3lqaA=="><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/login"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

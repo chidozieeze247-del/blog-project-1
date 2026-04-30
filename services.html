@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services - Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    .services-hero {
+      position: relative;
+      height: 80vh;
+      background: linear-gradient(to right, rgba(15, 107, 116, 0.85), rgba(22, 138, 151, 0.85)),
+        url('./asset/images/services\ img.jpg') center/cover no-repeat;
+      color: #fff;
+      display: flex;
+      width: 100%;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      transition: 1s all;
+      animation:services 10s ease-in-out infinite alternate;
+    }
+    @keyframes services{
+      0%{
+        background-position: center top;
+      }
+      50%{
+        transform: translate3d(-40px);
+      }
+      100%{
+        background-position: center bottom;
+      }
+    }
+
+    .services-hero .content {
+      max-width: 800px;
+      z-index: 2;
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    .services-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .services-hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      line-height: 1.7;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+
+    .services-overview {
+      background: #f8f9fa;
+      color: #333;
+      padding: 100px 8%;
+      text-align: center;
+    }
+
+    .services-overview h2 {
+      font-size: 2.5rem;
+      color: #168a97;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .services-overview p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      line-height: 1.7;
+      opacity: 0.8;
+    }
+
+    /* ===== SERVICES GRID ===== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 100px 8%;
+      background: #ffffff;
+    }
+
+    .service-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px 25px;
+      text-align: center;
+      border: 1px solid #eee;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card i {
+      font-size: 2.5rem;
+      color: #168a97;
+      margin-bottom: 20px;
+      transition: all 0.4s ease;
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    .service-card p {
+      color: #666;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .service-card:hover i {
+      color: #0f6b74;
+      transform: scale(1.1);
+    }
+
+    .cta-section {
+      background: linear-gradient(to right, #168a97, #0f6b74);
+      color: #fff;
+      text-align: center;
+      padding: 80px 8%;
+    }
+
+    .cta-section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .cta-section p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .cta-btn {
+      background: #fff;
+      color: #168a97;
+      padding: 14px 40px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .cta-btn:hover {
+      background: #0f6b74;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 900px) {
+      .services-hero h1 { font-size: 2.3rem; }
+      .services-hero p { font-size: 1rem; }
+      .services-overview h2 { font-size: 2rem; }
+    }
+  </style>
+</head>
+
+<body>
+      <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="products.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+
+
+  <section class="services-hero">
+    <div class="content">
+      <h1>Our AI Marketing Services</h1>
+      <p>We empower businesses with intelligent automation, data-driven strategies, and personalized customer engagement that drives real growth.</p>
+    </div>
+  </section>
+
+
+  <section class="services-overview">
+    <h2>Empowering Digital Growth with Smart AI</h2>
+    <p>At <strong>Digital Signature</strong>, we combine creativity and technology to deliver services that redefine marketing. From predictive analytics to AI-driven campaign automation, our solutions are designed to help your business connect smarter and grow faster.</p>
+  </section>
+
+
+  <section class="services-grid">
+    <div class="service-card">
+      <i class="fa fa-robot"></i>
+      <h3>AI Campaign Automation</h3>
+      <p>Automate your entire marketing journey — from targeting to engagement — powered by intelligent algorithms.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa fa-chart-line"></i>
+      <h3>Predictive Marketing Insights</h3>
+      <p>Leverage deep analytics to forecast customer trends and personalize campaigns for higher conversions.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa fa-lightbulb"></i>
+      <h3>Creative Optimization</h3>
+      <p>Combine AI and human creativity to craft high-performing campaigns and captivating brand visuals.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa fa-envelope-open-text"></i>
+      <h3>Email & CRM Solutions</h3>
+      <p>Reach your customers effectively with automated, personalized email workflows and CRM integration.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa fa-bullhorn"></i>
+      <h3>Social Media Intelligence</h3>
+      <p>Analyze engagement, predict trends, and optimize your brand’s social presence through smart AI tools.</p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa fa-cogs"></i>
+      <h3>Custom AI Integration</h3>
+      <p>Integrate our marketing AI modules directly into your systems for complete business scalability.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>Ready to Take Your Marketing to the Next Level?</h2>
+    <p>Start transforming your campaigns with our AI-driven tools and strategies today.</p>
+    <button class="cta-btn" onclick="window.location.href='login.html'">Get Started</button>
+  </section>
+
+
+<footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="#https://www.facebook.com/profile.php?id=61582054182684"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+  
+
+<script>
+
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    menuToggle.innerHTML = navLinks.classList.contains('active')
+      ? '<i class="fa fa-times"></i>'
+      : '<i class="fa fa-bars"></i>';
+  });
+
+  const dropdowns = document.querySelectorAll('.dropdown > a');
+  dropdowns.forEach(link => {
+    link.addEventListener('click', e => {
+      if (window.innerWidth <= 900) {
+        e.preventDefault();
+        console.log(e.preventDefault)
+        const parent = link.parentElement;
+        parent.classList.toggle('open');
+      }
+    });
+  });
+
+</script>
+</body>
+</html>

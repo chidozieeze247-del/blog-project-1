@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Illustrations - Digital Signature</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f9fafb;
+      color: #222;
+    }
+
+    .illustrations-hero {
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(rgba(10,60,65,0.85), rgba(10,60,65,0.85)),
+                  url('./asset/images/illustrations-bg.jpg') center/cover no-repeat;
+    }
+
+    .illustrations-hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    .illustrations-grid {
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .illustration-card {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform .3s;
+    }
+
+    .illustration-card:hover { transform: translateY(-6px); }
+
+    .illustration-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .illustration-card h3 {
+      padding: 15px;
+      font-size: 1.1rem;
+      color: #0f6b74;
+    }
+  </style>
+</head>
+<body>
+  <section class="illustrations-hero">
+    <div>
+      <h1>High-Quality Illustrations</h1>
+      <p>Engage your audience with visuals that bring your ideas to life.</p>
+    </div>
+  </section>
+
+  <div class="illustrations-grid">
+    <div class="illustration-card">
+      <img src="./asset/images/illustration1.jpg" alt="AI Illustration 1">
+      <h3>Creative Workflow</h3>
+    </div>
+    <div class="illustration-card">
+      <img src="./asset/images/illustration2.jpg" alt="AI Illustration 2">
+      <h3>Marketing Vision</h3>
+    </div>
+    <div class="illustration-card">
+      <img src="./asset/images/illustration3.jpg" alt="AI Illustration 3">
+      <h3>Productivity Boost</h3>
+    </div>
+  </div>
+</body>
+</html>

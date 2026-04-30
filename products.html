@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Signature | Products</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <style>
+
+    .products-hero {
+    background:
+    linear-gradient(rgba(10, 60, 65, 0.8), rgba(10, 60, 65, 0.8)),
+    url('./asset/images/Global\ Ai.jpeg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 180px 20px;
+    min-height: 80vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    }
+
+    .products-hero .hero-text h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .products-hero .hero-text p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+
+
+    .products-showcase {
+      padding: 80px 8%;
+      background: #f9fafb;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: all 0.4s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .product-card h3 {
+      font-size: 1.3rem;
+      margin: 20px 20px 10px;
+      color: #222;
+      font-weight: 600;
+    }
+
+    .product-card p {
+      color: #555;
+      margin: 0 20px 20px;
+      line-height: 1.6;
+      font-size: 0.95rem;
+      flex: 1;
+    }
+
+
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 20px 25px;
+      border-top: 1px solid #eee;
+    }
+
+    .card-actions .view-btn,
+    .card-actions .buy-btn {
+      padding: 10px 18px;
+      font-size: 0.95rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+    }
+
+    .card-actions .view-btn {
+      background: transparent;
+      border: 1px solid #168a97;
+      color: #168a97;
+    }
+
+    .card-actions .view-btn:hover {
+      background: #168a97;
+      color: #fff;
+    }
+
+    .card-actions .buy-btn {
+      background: #168a97;
+      color: #fff;
+      border: 1px solid #168a97;
+    }
+
+    .card-actions .buy-btn:hover {
+      background: #0f6771;
+    }
+
+
+    .load-more-container {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .load-more-btn {
+      background: #168a97;
+      color: #fff;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .load-more-btn:hover {
+      background: #0f6771;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Digital <span>Signature</span></div>
+
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fa fa-bars"></i>
+    </div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="dropdown">
+        <a href="service.html">Services <i class="fa fa-chevron-down"></i></a>
+        <ul class="dropdown-menu">
+          <li><a href="web.html">Web Design</a></li>
+          <li><a href="marketing.html">Marketing</a></li>
+          <li><a href="seo.html">SEO</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="product.html" class="active"
+          >Products <i class="fa fa-chevron-down"></i
+        ></a>
+        <ul class="dropdown-menu">
+          <li><a href="AItools.html">AI Tools</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="integration.html">Integrations</a></li>
+        </ul>
+      </li>
+      <li><a href="help.html">Help</a></li>
+    </ul>
+
+    <a href="started.html" class="btn-outline">Get It Now</a>
+  </nav>
+
+
+  <section class="products-hero">
+    <div class="hero-text">
+      <h1>Explore Our AI-Powered Products</h1>
+      <p>
+        Discover innovative tools designed to help you market smarter, automate
+        faster, and grow effortlessly.
+      </p>
+    </div>
+  </section>
+
+
+  <section class="products-showcase">
+    <div class="products-grid">
+     
+      <div class="product-card">
+        <img src="./asset/images/AI Gen.png" alt="AI Gen" />
+        <h3>AI Gen Writer</h3>
+        <p>
+          Turn simple ideas into full-scale marketing campaigns using next-gen
+          AI.
+        </p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/royalty profit.png" alt="Royalty Profit" />
+        <h3>Royalty Profit</h3>
+        <p>
+          Automate your publishing and earn royalties with zero manual effort.
+        </p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/obay ai.png" alt="Obay AI" />
+        <h3>Obay AI</h3>
+        <p>Leverage AI to create and sell digital products automatically.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/Ai Engine.png" alt="Obay AI" />
+        <h3>AI Engine Host</h3>
+        <p>Unlimited AI Hosting Powered by NVIDIA.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/magic bookz.png" alt="magic books" />
+        <h3>Magic Books</h3>
+        <p>Create Super Engaging Ai Books and Flipbooks in any language.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/click machine.png" alt="click gen" />
+        <h3>The Click Generator</h3>
+        <p>Instant Hands-Free Traffic Generator .</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/bookz ai.png" alt="bookz" />
+        <h3>Bookz AI</h3>
+        <p>World's First AI Turning Words into Profit.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/One dollar cash system.png" alt="onedollar" />
+        <h3>One Dollar Cash system</h3>
+        <p>JUST ONE SINGLE DOLLAR GETS YOU ACCESS.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/bonus builder.png" alt="bonusbuilder" />
+        <h3>Bonus Builder</h3>
+        <p>Bonus Builder AI - Build bonuses fast, boost conversions.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/Advanced Ai.png" alt="advancedai" />
+        <h3>Advanced AI</h3>
+        <p>All your favorite AI tools in one powerful platform.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/Ideogram.png" alt="Ideogram" />
+        <h3>Ideogram</h3>
+        <p>AI-powered system that helps you generate custom children's stories.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="./asset/images/Ai scale.png" alt="Obay AI" />
+        <h3>AI Scale Stack</h3>
+        <p>AI-powered business engine that grows an email list on autopilot.</p>
+        <div class="card-actions">
+          <button class="view-btn">View Details</button>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="load-more-container">
+      <button class="load-more-btn">Load More Products</button>
+    </div>
+  </section>
+
+
+  <footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script>
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      menuToggle.innerHTML = navLinks.classList.contains("active")
+        ? '<i class="fa fa-times"></i>'
+        : '<i class="fa fa-bars"></i>';
+    });
+  </script>
+</body>
+</html>

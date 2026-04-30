@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEO Optimization - Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    .seo-hero {
+      position: relative;
+      height: 80vh;
+      background: linear-gradient(to right, rgba(15, 107, 116, 0.85), rgba(22, 138, 151, 0.85)),
+        url('./asset/images/Seo\ image\ 1') center/cover no-repeat;
+      color: #fff;
+      display: flex;
+      width: 100%;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      transition: 1s all;
+      animation:services 10s ease-in-out infinite alternate;
+    }
+
+    .seo-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      animation: seoBg 18s infinite alternate ease-in-out, seoZoomRotate 10s infinite linear;
+      z-index: 0;
+      filter: brightness(0.8);
+    }
+
+    .seo-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(12, 85, 92, 0.65);
+      z-index: 1;
+    }
+
+    .seo-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      padding: 20px;
+    }
+
+    .seo-hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 15px;
+      line-height: 1.2;
+    }
+
+    .seo-hero p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-bottom: 25px;
+      max-width: 650px;
+      margin-inline: auto;
+    }
+
+    .seo-hero .hero-btn {
+      background: #fff;
+      color: #168a97;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .seo-hero .hero-btn:hover {
+      background: #168a97;
+      color: #fff;
+    }
+
+    @keyframes seoBg {
+      0% {
+        background-image: url('./asset/images/Seo\ 3.jpg');
+      }
+      33% {
+        background-image: url('./asset/images/seo\ 4.jpg');
+      }
+      66% {
+        background-image: url('./asset/images/seo\ 5.jpg');
+      }
+      100% {
+        background-image: url('./asset/images/Seo\ Image\ 2.jpg');
+      }
+    }
+
+    @keyframes seoZoomRotate {
+      0% {
+        transform: scale(1) rotate(0deg);
+      }
+      50% {
+        transform: scale(1.05) rotate(1deg);
+      }
+      100% {
+        transform: scale(1) rotate(-1deg);
+      }
+    }
+
+    .seo-services {
+      padding: 80px 8%;
+      background: #f9fafb;
+      text-align: center;
+    }
+
+    .seo-services h2 {
+      font-size: 2.2rem;
+      color: #168a97;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .seo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .seo-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px 25px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: all 0.4s ease;
+    }
+
+    .seo-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .seo-card h3 {
+      color: #0f6b74;
+      margin-bottom: 15px;
+      font-size: 1.3rem;
+    }
+
+    .seo-card p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .seo-stats {
+      background: linear-gradient(to right, #168a97, #0f6b74);
+      color: #fff;
+      text-align: center;
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+    }
+
+    .seo-stat {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    .seo-stat span {
+      display: block;
+      font-size: 1rem;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-top: 10px;
+    }
+
+
+    .seo-cta {
+      text-align: center;
+      padding: 80px 8%;
+      background: #fff;
+    }
+
+    .seo-cta h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      color: #168a97;
+    }
+
+    .seo-cta p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: #555;
+    }
+
+    .seo-cta a {
+      background: #168a97;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .seo-cta a:hover {
+      background: #0f6b74;
+    }
+
+
+    footer {
+      background: #fff;
+      text-align: center;
+      color: #555;
+      padding: 15px;
+      border-top: 1px solid #ddd;
+      font-size: 0.9rem;
+    }
+    footer span {
+      color: #168a97;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+    <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="products.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+
+  <section class="seo-hero">
+    <div class="seo-hero-content">
+      <h1>Optimize. Rank. Dominate.</h1>
+      <p>Boost your brand visibility with AI-powered SEO strategies that drive real traffic, real engagement, and real growth.</p>
+      <a href="#services" class="hero-btn">Discover How</a>
+    </div>
+  </section>
+
+
+  <section id="services" class="seo-services">
+    <h2>Our SEO Services</h2>
+    <div class="seo-grid">
+      <div class="seo-card">
+        <h3>Keyword Research</h3>
+        <p>We identify high-value keywords your audience actually searches for, maximizing organic visibility and clicks.</p>
+      </div>
+      <div class="seo-card">
+        <h3>On-Page Optimization</h3>
+        <p>Enhance your content structure, meta tags, and internal linking to improve search rankings and user experience.</p>
+      </div>
+      <div class="seo-card">
+        <h3>Technical SEO</h3>
+        <p>We fix site speed, mobile responsiveness, and crawlability to ensure top-notch performance on Google.</p>
+      </div>
+      <div class="seo-card">
+        <h3>Content Strategy</h3>
+        <p>AI-driven content strategies that position your brand as an authority in your niche and drive engagement.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="seo-stats">
+    <div class="seo-stat">+300% <span>Organic Traffic Boost</span></div>
+    <div class="seo-stat">#1 <span>Google Rankings Achieved</span></div>
+    <div class="seo-stat">5x <span>Conversion Growth</span></div>
+    <div class="seo-stat">98% <span>Client Satisfaction</span></div>
+  </section>
+
+  <section class="seo-cta">
+    <h2>Let's Grow Your Brand Visibility</h2>
+    <p>Partner with Digital Signature to dominate search results and convert organic traffic into loyal customers.</p>
+    <a href="started.html">Get Started</a>
+  </section>
+
+
+<footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/profile.php?id=61582054182684"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/dsig_nature?s=21"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/dsig_nature?igsh=MWp2MnhubjhsY3lqaA=="><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/login"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

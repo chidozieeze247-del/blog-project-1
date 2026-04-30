@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics Dashboard - Digital Signature</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+
+    .analytics-hero {
+        background: linear-gradient(to right, rgba(0,60,65,0.95), rgba(0,60,65,0.9)),
+        url('./asset/images/analytics.jpeg') center/cover no-repeat;
+        color: #fff;
+        text-align: center;
+        padding: 0 20px;
+        height: 60vh; 
+        display: flex;
+        min-height: 100vh;
+        flex-direction: column;
+        justify-content: center;  
+        align-items: center;    
+        position: relative;
+    }
+
+    .analytics-hero h1 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .analytics-hero p {
+        max-width: 700px;
+        margin: 0 auto;
+        font-size: 1.1rem;
+        opacity: 0.9;
+        line-height: 1.6;
+    }
+
+
+    /* Curved Divider */
+    .curve-divider {
+      position: relative;
+      height: 100px;
+      overflow: hidden;
+    }
+
+    .curve-divider svg {
+      position: absolute;
+      top: -1px;
+      left: 0;
+      width: 100%;
+      height: 100px;
+    }
+
+    /* ANALYTICS CONTENT */
+    .analytics-container {
+      padding: 80px 6%;
+    }
+
+    .page-title {
+      text-align: center;
+      color: #168a97;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 50px;
+    }
+
+    /* SUMMARY CARDS */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-bottom: 60px;
+    }
+
+    .stat-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      padding: 30px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    .stat-card h3 {
+      color: #168a97;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .stat-card p {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #0f6b74;
+    }
+
+    /* CHARTS SECTION */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 40px;
+    }
+
+    .chart-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      padding: 30px;
+    }
+
+    .chart-card h4 {
+      color: #168a97;
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      margin-top: 80px;
+      background: #0f6b74;
+      color: #e5f4f5;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+
+ <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="products.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+
+  <!-- HERO SECTION -->
+  <section class="analytics-hero">
+    <h1>Your Marketing Analytics, Simplified</h1>
+    <p>Visualize, analyze, and optimize your campaigns with AI-driven insights designed to help you grow smarter.</p>
+  </section>
+
+  <!-- Curved Divider -->
+  <div class="curve-divider">
+    <svg viewBox="0 0 1440 100" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#f4f6f8" d="M0,64L1440,0L1440,100L0,100Z"></path>
+    </svg>
+  </div>
+
+  <section class="analytics-container">
+    <h1 class="page-title">Analytics Dashboard</h1>
+
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>Total Users</h3>
+        <p>12,458</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Active Campaigns</h3>
+        <p>348</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Conversions</h3>
+        <p>7,923</p>
+      </div>
+      
+      <div class="stat-card">
+        <h3>Revenue Growth</h3>
+        <p>$42.5K</p>
+      </div>
+    </div>
+
+    <div class="charts-grid">
+      <div class="chart-card">
+        <h4>Monthly User Growth</h4>
+        <canvas id="userGrowthChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h4>Campaign Performance</h4>
+        <canvas id="campaignChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h4>Revenue Breakdown</h4>
+        <canvas id="revenueChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+<footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="#https://www.facebook.com/profile.php?id=61582054182684"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+  
+    const ctx1 = document.getElementById('userGrowthChart').getContext('2d');
+    new Chart(ctx1, {
+      type: 'line',
+      data: {
+        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug'],
+        datasets: [{
+          label: 'Users',
+          data: [300, 600, 900, 1500, 2500, 4200, 5800, 7200],
+          borderColor: '#168a97',
+          backgroundColor: 'rgba(22,138,151,0.2)',
+          borderWidth: 2,
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } } }
+    });
+
+
+    const ctx2 = document.getElementById('campaignChart').getContext('2d');
+    new Chart(ctx2, {
+      type: 'bar',
+      data: {
+        labels: ['Email', 'Social Media', 'Ads', 'SEO', 'Affiliate'],
+        datasets: [{
+          label: 'Conversions',
+          data: [1200, 800, 950, 600, 450],
+          backgroundColor: ['#168a97', '#0f6b74', '#34c1c8', '#56d0db', '#7ee3eb']
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } } }
+    });
+
+    const ctx3 = document.getElementById('revenueChart').getContext('2d');
+    new Chart(ctx3, {
+      type: 'doughnut',
+      data: {
+        labels: ['Subscriptions', 'Ads', 'Affiliate', 'Others'],
+        datasets: [{
+          data: [55, 25, 15, 5],
+          backgroundColor: ['#168a97', '#34c1c8', '#0f6b74', '#7ee3eb'],
+          borderWidth: 1
+        }]
+      },
+      options: { responsive: true }
+    });
+  </script>
+
+</body>
+</html>

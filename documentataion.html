@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Documentation | Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Simple, self-contained styles for the documentation page */
+    .doc-hero {
+      background: linear-gradient(120deg, rgba(7,60,66,0.85), rgba(12,94,102,0.85)),
+                  url('./asset/images/documentation-bg.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .doc-hero h1 { font-size: 2.6rem; margin: 0 0 10px; }
+    .doc-hero p { margin: 0; opacity: 0.95; max-width: 900px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+
+    .doc-container {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 32px;
+      padding: 48px 6%;
+      align-items: start;
+    }
+
+    /* Sidebar */
+    .doc-sidebar {
+      position: sticky;
+      top: 24px;
+      align-self: start;
+      background: #fff;
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      height: fit-content;
+    }
+    .doc-sidebar h3 { margin: 0 0 12px; color: #168a97; }
+    .doc-sidebar nav ul { list-style: none; margin: 0; padding: 0; }
+    .doc-sidebar nav li { margin: 6px 0; }
+    .doc-sidebar nav a {
+      color: #333;
+      text-decoration: none;
+      display: block;
+      padding: 8px 10px;
+      border-radius: 8px;
+      transition: background 0.18s, color 0.18s;
+      font-weight: 500;
+    }
+    .doc-sidebar nav a:hover { background: rgba(22,138,151,0.06); color: #0f6b74; }
+    .doc-sidebar nav a.active {
+      background: linear-gradient(90deg, rgba(22,138,151,0.12), rgba(15,107,116,0.08));
+      color: #0f6b74;
+      box-shadow: inset 0 0 0 1px rgba(22,138,151,0.06);
+    }
+
+    /* Content column */
+    .doc-content {
+      background: #fff;
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    }
+    .doc-section { padding: 28px 0; border-bottom: 1px dashed #eef3f3; }
+    .doc-section:last-child { border-bottom: none; }
+    .doc-section h2 { color: #168a97; margin-top: 0; margin-bottom: 12px; }
+    .doc-section p { color: #444; line-height: 1.7; }
+    .doc-section .muted { color: #666; font-size: 0.95rem; margin-top: 8px; }
+
+    /* Integrations detail list */
+    .integration-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .integration-item {
+      background: #f7fbfb;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #eef7f7;
+    }
+    .integration-item h4 { margin: 0 0 6px; font-size: 1rem; color: #0f6b74; }
+    .integration-item p { margin: 0; font-size: 0.95rem; color: #444; }
+
+    /* FAQ */
+    .faq-list { margin-top: 12px; }
+    .faq-item { margin-bottom: 14px; }
+    .faq-item summary { font-weight: 600; cursor: pointer; color: #0f6b74; list-style: none; }
+    .faq-item details[open] summary { color: #0b565a; }
+    .faq-item p { margin: 8px 0 0; color: #444; }
+
+    /* Analytics overview mini-cards */
+    .analytics-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .analytics-card {
+      background: linear-gradient(180deg,#fff,#f8ffff);
+      padding: 16px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+    }
+    .analytics-card h3 { margin: 0; color: #0f6b74; font-size: 1.25rem; }
+    .analytics-card p { margin: 6px 0 0; color: #666; font-size: 0.95rem; }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .doc-container { grid-template-columns: 1fr; padding: 28px 5%; }
+      .doc-sidebar { position: relative; top: auto; margin-bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="doc-hero">
+    <h1>Digital Signature Documentation</h1>
+    <p>Guides, integrations, analytics overview, and FAQs — everything you need to get the most from our AI marketing platform.</p>
+  </section>
+
+  <!-- MAIN PAGE -->
+  <div class="doc-container">
+    <!-- SIDEBAR / NAV -->
+    <aside class="doc-sidebar" aria-label="Documentation navigation">
+      <h3>Contents</h3>
+      <nav>
+        <ul>
+          <li><a href="#getting-started" data-target="getting-started">Getting Started</a></li>
+          <li><a href="#account-setup" data-target="account-setup">Account Setup</a></li>
+          <li><a href="#integrations" data-target="integrations">Integrations</a></li>
+          <li><a href="#analytics-overview" data-target="analytics-overview">Analytics Overview</a></li>
+          <li><a href="#faq" data-target="faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="doc-content">
+
+      <!-- Getting Started -->
+      <section id="getting-started" class="doc-section" data-section>
+        <h2>Getting Started</h2>
+        <p>Welcome to Digital Signature. This quick start guide helps you go from zero to running your first AI-driven campaign:</p>
+        <ol>
+          <li>Create an account (Get Started) and verify your email.</li>
+          <li>Complete your company profile — set timezone, currency, and billing.</li>
+          <li>Connect one or more integrations (CRM, Analytics, eCommerce) to sync data.</li>
+          <li>Create a campaign: choose objective, audience, creative, and automation rules.</li>
+          <li>Launch and monitor results from the Analytics dashboard.</li>
+        </ol>
+        <p class="muted">Tip: New users should connect their analytics and CRM first — it speeds up onboarding and improves AI recommendations.</p>
+      </section>
+
+      <!-- Account Setup -->
+      <section id="account-setup" class="doc-section" data-section>
+        <h2>Account Setup</h2>
+        <p>To configure your account, go to <strong>Account &gt; Settings</strong>. Key areas:</p>
+        <ul>
+          <li><strong>Profile:</strong> Name, company, and contact email.</li>
+          <li><strong>Billing:</strong> Add billing method and view invoices.</li>
+          <li><strong>Team & Access:</strong> Invite teammates and manage roles.</li>
+          <li><strong>Security:</strong> Enable 2FA and manage active sessions.</li>
+        </ul>
+        <p class="muted">If you need enterprise SSO, contact support to enable SAML/OpenID Connect.</p>
+      </section>
+
+      <!-- Integrations -->
+      <section id="integrations" class="doc-section" data-section>
+        <h2>Integrations</h2>
+        <p>Digital Signature connects to your existing tools so data flows seamlessly across systems. Below are the most common integrations and what they enable.</p>
+
+        <div class="integration-list">
+          <div class="integration-item">
+            <h4>CRM (Salesforce, HubSpot, Pipedrive)</h4>
+            <p>Sync leads, contacts, and conversion events. Enables automated lead scoring and campaign-triggered outreach.</p>
+          </div>
+
+          <div class="integration-item">
+            <h4>Analytics (Google Analytics, Meta Pixel)</h4>
+            <p>Send campaign events and conversions to your analytics platform for deep reporting and attribution.</p>
+          </div>
+
+          <div class="integration-item">
+            <h4>eCommerce (Shopify, WooCommerce)</h4>
+            <p>Import products, track purchases, and run lifecycle campaigns (cart recovery, upsells, cross-sells).</p>
+          </div>
+
+          <div class="integration-item">
+            <h4>Email Providers (SendGrid, Mailgun)</h4>
+            <p>Deliver transactional and campaign emails using your own sending domain for better deliverability.</p>
+          </div>
+
+          <div class="integration-item">
+            <h4>Payment Gateways</h4>
+            <p>Integrate with Stripe or PayPal to process payments and track revenue tied to campaigns.</p>
+          </div>
+
+          <div class="integration-item">
+            <h4>Custom API</h4>
+            <p>Use our REST API or webhooks to push/pull data programmatically for advanced workflows.</p>
+          </div>
+        </div>
+
+        <p style="margin-top:16px;">Each integration includes setup instructions and security notes inside the product UI. For platform-specific guidance (e.g., Shopify app installation), click the Integrations page inside your dashboard.</p>
+      </section>
+
+      <!-- Analytics Overview -->
+      <section id="analytics-overview" class="doc-section" data-section>
+        <h2>Analytics Overview</h2>
+        <p>Our Analytics dashboard consolidates KPIs, campaign performance, and audience behavior into a single view.</p>
+
+        <div class="analytics-cards">
+          <div class="analytics-card">
+            <h3>Overview</h3>
+            <p>Top-level metrics: users, sessions, conversion rate, revenue.</p>
+          </div>
+
+          <div class="analytics-card">
+            <h3>Campaigns</h3>
+            <p>Detailed campaign performance, A/B test results, and ROI breakdowns.</p>
+          </div>
+
+          <div class="analytics-card">
+            <h3>Funnels</h3>
+            <p>Visualize user journeys and drop-off points to optimize conversion paths.</p>
+          </div>
+
+          <div class="analytics-card">
+            <h3>Reports & Exports</h3>
+            <p>Schedule automated PDF/CSV exports or pull data via API.</p>
+          </div>
+        </div>
+
+        <p class="muted" style="margin-top:12px;">Pro tip: Connect your Google Analytics and CRM to unlock multi-touch attribution and deeper audience segmentation.</p>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="doc-section" data-section>
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <details>
+              <summary>How do I connect my CRM?</summary>
+              <p>Open the Integrations page in your dashboard, choose your CRM, and follow the one-click OAuth flow. For custom CRMs use the API key method described in the integration detail.</p>
+            </details>
+          </div>
+
+          <div class="faq-item">
+            <details>
+              <summary>How long does onboarding take?</summary>
+              <p>Basic onboarding (connect analytics + CRM) takes 10–30 minutes. Full onboarding with data sync can take 24–48 hours depending on data volume.</p>
+            </details>
+          </div>
+
+          <div class="faq-item">
+            <details>
+              <summary>Can I export reports?</summary>
+              <p>Yes — navigate to Analytics → Reports and choose Export to CSV/PDF. You can also schedule automated exports to your email or SFTP endpoint.</p>
+            </details>
+          </div>
+
+          <div class="faq-item">
+            <details>
+              <summary>How does AI recommend audiences?</summary>
+              <p>Our models analyze historical campaign performance, user behavior, and conversion signals to surface high-potential audiences and recommended bid/budget strategies.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- small script: smooth scroll + scroll spy -->
+  <script>
+    // Smooth scrolling for sidebar links
+    document.querySelectorAll('.doc-sidebar a').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const id = this.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if (!el) return;
+        window.scrollTo({
+          top: el.getBoundingClientRect().top + window.scrollY - 24, // offset for sticky header
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    // Scroll spy: highlight active link
+    const sections = Array.from(document.querySelectorAll('[data-section]'));
+    const sidebarLinks = Array.from(document.querySelectorAll('.doc-sidebar a'));
+
+    function onScrollSpy() {
+      const threshold = window.innerHeight * 0.25;
+      let activeId = sections[0].id;
+
+      for (const sec of sections) {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top <= threshold && rect.bottom > threshold) {
+          activeId = sec.id;
+          break;
+        }
+      }
+
+      sidebarLinks.forEach(a => {
+        if (a.getAttribute('href') === '#' + activeId) {
+          a.classList.add('active');
+        } else {
+          a.classList.remove('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', onScrollSpy, { passive: true });
+    window.addEventListener('resize', onScrollSpy);
+    // initialize
+    onScrollSpy();
+  </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Kit - Digital Signature</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f3f7f9;
+      color: #222;
+    }
+
+    .ui-hero {
+      height: 85vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(135deg, rgba(22,138,151,0.9), rgba(10,60,65,0.9)),
+                  url('./asset/images/ui-kit-bg.jpg') center/cover no-repeat;
+      animation: fadeMove 10s ease-in-out infinite alternate;
+    }
+
+    @keyframes fadeMove {
+      0% { background-position: left; }
+      100% { background-position: right; }
+    }
+
+    .ui-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .ui-hero p {
+      max-width: 650px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .ui-components {
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .component-card {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+      transition: transform .3s;
+    }
+
+    .component-card:hover { transform: translateY(-6px); }
+
+    .component-card h3 {
+      color: #0f6b74;
+      margin-bottom: 10px;
+    }
+
+    .component-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <section class="ui-hero">
+    <h1>Digital Signature UI Kit</h1>
+    <p>Access beautifully crafted components designed to help you build consistent, modern interfaces.</p>
+  </section>
+
+  <section class="ui-components">
+    <div class="component-card">
+      <h3>Buttons & Controls</h3>
+      <p>Fully responsive buttons and input styles ready for any theme.</p>
+    </div>
+    <div class="component-card">
+      <h3>Navigation Menus</h3>
+      <p>Customizable headers and menus to match your design language.</p>
+    </div>
+    <div class="component-card">
+      <h3>Cards & Modals</h3>
+      <p>Pre-built layouts for product cards, pop-ups, and info boxes.</p>
+    </div>
+  </section>
+</body>
+</html>

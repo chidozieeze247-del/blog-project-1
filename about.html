@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+      <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+    <style>
+
+.about-hero {
+  background: linear-gradient(rgba(22, 138, 151, 0.85), rgba(22, 138, 151, 0.85)),
+    url('./asset/images/about-bg.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.about-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-hero-content p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+.about-overview {
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-container {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #168a97;
+}
+
+.about-text p {
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+.mission-vision {
+  background-color: #f9f9f9;
+  padding: 80px 10%;
+}
+
+.mv-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.mv-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.mv-card:hover {
+  transform: translateY(-10px);
+}
+
+.mv-card h3 {
+  color: #168a97;
+  margin-bottom: 15px;
+}
+
+
+.team-section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.team-section h2 {
+  font-size: 2rem;
+  color: #168a97;
+  margin-bottom: 10px;
+}
+
+.team-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.team-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+}
+
+.team-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.team-card h4 {
+  color: #168a97;
+  font-weight: 600;
+}
+
+.team-card span {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+.cta-section {
+  background-color: #168a97;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cta-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  background: #fff;
+  color: #168a97;
+  border: none;
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #e8e8e8;
+  transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+  .about-overview {
+    padding: 50px 5%;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-image {
+    order: -1;
+  }
+
+  .about-hero-content h1 {
+    font-size: 2.2rem;
+  }
+}
+
+.about-hero {
+  background: 
+    linear-gradient(rgba(10, 60, 65, 0.8), rgba(10, 60, 65, 0.8)),
+    url('./asset/images/stractegy.jpeg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 180px 20px;
+    min-height: 80vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.about-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-hero-content p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+.about-overview {
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-container {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #168a97;
+}
+
+.about-text p {
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+ 
+}
+     
+.about-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.mission-vision {
+  background-color: #f9f9f9;
+  padding: 80px 10%;
+}
+
+.mv-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.mv-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.mv-card:hover {
+  transform: translateY(-10px);
+}
+
+.mv-card h3 {
+  color: #168a97;
+  margin-bottom: 15px;
+}
+
+
+.team-section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.team-section h2 {
+  font-size: 2rem;
+  color: #168a97;
+  margin-bottom: 10px;
+}
+
+.team-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.team-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+}
+
+.team-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.team-card h4 {
+  color: #168a97;
+  font-weight: 600;
+}
+
+.team-card span {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+.cta-section {
+  background-color: #168a97;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cta-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  background: #fff;
+  color: #168a97;
+  border: none;
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.cta-btn:hover {
+  background: #e8e8e8;
+  transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+  .about-overview {
+    padding: 50px 5%;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-image {
+    order: -1;
+  }
+
+  .about-hero-content h1 {
+    font-size: 2.2rem;
+  }
+}
+
+    </style>
+
+
+
+
+  
+    <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="marketing.html">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="products.html">Products <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="product.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+
+<section class="about-hero">
+  <div class="about-hero-content">
+    <h1>About Digital Signature</h1>
+    <p>Empowering marketers and creators with intelligent tools that turn ideas into impact.</p>
+  </div>
+</section>
+
+
+<section class="about-overview">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>Who We Are</h2>
+ <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 15px;">
+      At <strong>Digital Signature</strong>, we’re shaping the future of business through 
+      <strong>cutting-edge AI innovation</strong>. 
+      Our mission is to create <strong>intelligent products</strong> that help brands elevate 
+      their performance, automate workflows, and unlock new levels of growth.
+    </p>
+    <p style="font-size: 1.2rem; line-height: 1.8;">
+      From smart marketing tools to next-generation automation systems, 
+      we empower businesses to connect, create, and scale effortlessly. 
+      Driven by innovation and creativity, we don't just build AI products,
+      <strong>we craft digital experiences that redefine success.</strong>
+    </p>
+    </div>
+
+    <div class="about-image">
+      <img src="./asset/images/AI image.jpeg" alt="About Digital Signature" />
+    </div>
+  </div>
+</section>
+
+
+<section class="mission-vision">
+  <div class="mv-container">
+    <div class="mv-card">
+      <h3>🎯 Our Mission</h3>
+      <p>
+        To empower businesses worldwide with innovative, AI-driven products that simplify marketing, 
+        enhance creativity, and accelerate growth. 
+        
+      </p>
+    </div>
+
+    <div class="mv-card">
+      <h3>🌍 Our Vision</h3>
+      <p>
+        To become the world’s leading AI marketing ecosystem, where innovation meets creativity and automation feels human.
+      </p>
+    </div>
+
+    <div class="mv-card">
+      <h3>💡 Our Values</h3>
+      <p>
+        Innovation, integrity, and impact.  
+        We’re passionate about delivering solutions that are smart, transparent, and transformative.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="team-section">
+  <h2>Meet Our Team</h2>
+  <p>Creative minds and tech innovators behind Digital Signature</p>
+
+  <div class="team-grid">
+    <div class="team-card">
+      <img src="./asset/images/chiedozie.jpg" alt="SpedRex" />
+      <h4>SpedRex</h4>
+      <span>Founder & CEO</span>
+    </div>
+
+    <div class="team-card">
+      <img src="./asset/images/female 1.jpeg" alt="Ada" />
+      <h4>Ada Kingsley</h4>
+      <span>Product Designer</span>
+    </div>
+
+    <div class="team-card">
+      <img src="./asset/images/product creator male.jpeg" alt="John" />
+      <h4>John Williams</h4>
+      <span>Marketing Lead</span>
+    </div>
+
+    <div class="team-card">
+      <img src="./asset/images/female 2.jpeg" alt="Sarah" />
+      <h4>Sarah Obi</h4>
+      <span>AI Engineer</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta-section">
+  <h2>Join Thousands of Businesses Elevating Their Growth with Digital Signature</h2>
+  <a href="started.html" class="cta-btn">Get Started</a>
+</section>
+
+<footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    menuToggle.innerHTML = navLinks.classList.contains('active')
+      ? '<i class="fa fa-times"></i>'
+      : '<i class="fa fa-bars"></i>';
+  });
+
+  const dropdowns = document.querySelectorAll('.dropdown > a');
+  dropdowns.forEach(link => {
+    link.addEventListener('click', e => {
+      if (window.innerWidth <= 900) {
+        e.preventDefault();
+        console.log(e.preventDefault)
+        const parent = link.parentElement;
+        parent.classList.toggle('open');
+      }
+    });
+  });
+
+</script>
+</body>
+</html>

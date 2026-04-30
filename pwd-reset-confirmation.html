@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Reset Confirmation - Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    *{
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      box-sizing: border-box;
+      padding: 0;
+    }
+    body {
+      
+      background: linear-gradient(to bottom right, #168a97, #0f6b74);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      flex-direction: column;
+       background: linear-gradient(rgba(10, 60, 65, 0.8), rgba(10, 60, 65, 0.8)),
+      url('./asset/images/future\ trend.jpeg') center/cover no-repeat;
+      animation: updown 10s ease-in-out infinite alternate;
+    
+    }
+    @keyframes updown{
+      0%{
+        background-position: center top;
+      }
+      50%{
+        transform: translate3d(-40px);
+      }
+      100%{
+        background-position: center bottom;
+      }
+    }
+    .confirmation-box {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 50px 40px;
+      max-width: 500px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .confirmation-box h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .confirmation-box p {
+      font-size: 1.1rem;
+      color: #e0f5f6;
+      margin-bottom: 30px;
+    }
+
+    .btn-home {
+      background: #fff;
+      color: #168a97;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-home:hover {
+      background: #e0f5f6;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      text-align: center;
+      font-size: 0.9rem;
+      width: 100%;
+      color: #cce6e8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="confirmation-box">
+    <h1>Check Your Email 📩</h1>
+    <p>We've sent you an email with a secure link to reset your password.  
+       Please check your inbox and follow the instructions.</p>
+    <a href="login.html" class="btn-home">Return to Login</a>
+  </div>
+
+  <footer>
+    &copy; 2025 <span>Digital Signature</span>. All rights reserved.
+  </footer>
+
+</body>
+</html>

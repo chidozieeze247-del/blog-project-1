@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Pages - Digital Signature</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f8fafb;
+      color: #222;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(120deg, rgba(22, 138, 151, 0.85), rgba(12,94,102,0.85)),
+                  url('./asset/images/landing-page.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 150px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto;
+      opacity: 0.95;
+      font-size: 1.1rem;
+    }
+
+    /* Landing cards */
+    .landing-section {
+      padding: 80px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+    }
+
+    .landing-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .landing-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+    }
+
+    .landing-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .landing-card-content {
+      padding: 20px;
+    }
+
+    .landing-card h3 {
+      color: #0f6b74;
+      margin-bottom: 8px;
+    }
+
+    .landing-card p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .landing-card a {
+      display: inline-block;
+      background: #168a97;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .landing-card a:hover {
+      background: #0f6b74;
+    }
+
+    footer {
+      background: #0f6b74;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Landing Pages That Convert</h1>
+    <p>Build stunning, high-performing landing pages in minutes — optimized for conversions and powered by AI.</p>
+  </section>
+
+  <section class="landing-section">
+    <div class="landing-card">
+      <img src="./asset/images/startup-landing.jpg" alt="Startup Landing">
+      <div class="landing-card-content">
+        <h3>Startup Launch Page</h3>
+        <p>Perfect for showcasing your new product or SaaS idea with impact and clarity.</p>
+        <a href="#">Preview</a>
+      </div>
+    </div>
+
+    <div class="landing-card">
+      <img src="./asset/images/ecommerce-landing.jpg" alt="E-commerce Landing">
+      <div class="landing-card-content">
+        <h3>E-Commerce Landing</h3>
+        <p>Designed to boost sales and promote new collections with persuasive CTAs.</p>
+        <a href="#">Preview</a>
+      </div>
+    </div>
+
+    <div class="landing-card">
+      <img src="./asset/images/agency-landing.jpg" alt="Agency Landing">
+      <div class="landing-card-content">
+        <h3>Creative Agency Page</h3>
+        <p>Highlight your portfolio, services, and client testimonials in style.</p>
+        <a href="#">Preview</a>
+      </div>
+    </div>
+
+    <div class="landing-card">
+      <img src="./asset/images/app-landing.jpg" alt="App Landing">
+      <div class="landing-card-content">
+        <h3>Mobile App Landing</h3>
+        <p>Showcase your app features, downloads, and reviews with a modern design.</p>
+        <a href="#">Preview</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Digital Signature. All rights reserved.
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing - Digital Signature</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f8fafb;
+      color: #222;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, rgba(12,94,102,0.9), rgba(22,138,151,0.9)),
+                  url('./asset/images/pricing-bg.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 150px 20px;
+    }
+
+    .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+    .hero p { max-width: 700px; margin: 10px auto; opacity: 0.9; }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      padding: 80px 10%;
+    }
+
+    .plan {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.05);
+      padding: 40px 25px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .plan:hover { transform: translateY(-6px); }
+
+    .plan h3 { color: #168a97; margin-bottom: 10px; }
+    .price { font-size: 2rem; color: #0f6b74; margin-bottom: 15px; }
+
+    ul.features {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      text-align: left;
+    }
+
+    ul.features li {
+      padding: 8px 0;
+      font-size: 0.95rem;
+      color: #444;
+      display: flex;
+      align-items: center;
+    }
+
+    ul.features li::before {
+      content: "✔";
+      color: #168a97;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background: #168a97;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn:hover { background: #0f6b74; }
+
+    footer {
+      background: #0f6b74;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Simple, Transparent Pricing</h1>
+    <p>Choose a plan that grows with your business. No hidden fees, no surprises.</p>
+  </section>
+
+  <section class="pricing-grid">
+    <div class="plan">
+      <h3>Starter</h3>
+      <div class="price">$29/mo</div>
+      <ul class="features">
+        <li>1 User License</li>
+        <li>5 Landing Page Templates</li>
+        <li>Basic Analytics</li>
+        <li>Email Support</li>
+      </ul>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+
+    <div class="plan">
+      <h3>Professional</h3>
+      <div class="price">$79/mo</div>
+      <ul class="features">
+        <li>Up to 10 Users</li>
+        <li>Unlimited Landing Pages</li>
+        <li>Advanced AI Insights</li>
+        <li>Priority Email & Chat Support</li>
+      </ul>
+      <a href="#" class="btn">Upgrade</a>
+    </div>
+
+    <div class="plan">
+      <h3>Enterprise</h3>
+      <div class="price">$199/mo</div>
+      <ul class="features">
+        <li>Unlimited Users</li>
+        <li>Custom Integrations</li>
+        <li>Dedicated Account Manager</li>
+        <li>24/7 Support & Training</li>
+      </ul>
+      <a href="#" class="btn">Contact Sales</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Digital Signature. All rights reserved.
+  </footer>
+</body>
+</html>

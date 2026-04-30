@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing - Digital Signature</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <style>
+
+    .marketing-hero {
+      background: linear-gradient(to right, rgba(22,138,151,0.95), rgba(10,60,65,0.9)),
+                  url('./asset/images/marketing-bg.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 140px 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .marketing-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      animation: slideDown 1.5s ease forwards;
+    }
+
+    .marketing-hero p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      opacity: 0.9;
+      line-height: 1.7;
+      animation: fadeInUp 2s ease forwards;
+    }
+
+ 
+    .marketing-services {
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      background: #f8fafa;
+    }
+
+    .service-card {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: all 0.4s ease;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    }
+
+    .service-card i {
+      font-size: 2.5rem;
+      color: #168a97;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+      color: #222;
+    }
+
+    .service-card p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Campaign Insights Section */
+    .marketing-insights {
+      background: #168a97;
+      color: #fff;
+      padding: 100px 8%;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .marketing-insights::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(rgba(255,255,255,0.08), transparent);
+      animation: pulse 8s infinite linear;
+    }
+
+    .marketing-insights h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .marketing-insights p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+      opacity: 0.9;
+    }
+
+
+    .marketing-cta {
+      padding: 80px 8%;
+      text-align: center;
+      background: #f2f9f9;
+    }
+
+    .marketing-cta h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #0f6b74;
+    }
+
+    .marketing-cta p {
+      font-size: 1.05rem;
+      margin-bottom: 25px;
+      color: #444;
+    }
+
+    .marketing-cta .cta-btn {
+      background: #168a97;
+      color: #fff;
+      border: none;
+      padding: 14px 35px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .marketing-cta .cta-btn:hover {
+      background: #0f6b74;
+      transform: scale(1.05);
+    }
+
+
+    @keyframes fadeIn { 
+        from {
+            opacity: 0;
+        } 
+        to{
+            opacity: 1;
+        } }
+
+    @keyframes fadeInUp { 
+        from {
+            opacity: 0; 
+            transform: translateY(30px);
+        } 
+        to {
+            opacity: 1; transform: translateY(0);
+        } }
+
+    @keyframes slideDown {
+         from {
+            transform: translateY(-30px);
+            opacity: 0;
+        } 
+        to {
+            transform: translateY(0); 
+            opacity: 1;
+        } }
+    @keyframes fadeUp { 
+        from {
+            opacity: 0; transform: translateY(40px);
+        } 
+        to {
+            opacity: 1; transform: translateY(0);
+        
+        } }
+    @keyframes pulse {
+         0% {transform: rotate(0);
+        } 100% {transform: rotate(360deg);
+        } }
+  </style>
+</head>
+<body>
+
+      <nav class="navbar">
+  <div class="logo">Digital <span>Signature</span></div>
+
+ 
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fa fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="dropdown">
+      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="web.html">Web Design</a></li>
+        <li><a href="#">Marketing</a></li>
+        <li><a href="seo.html">SEO</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <a href="product.html">Products<i class="fa fa-chevron-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="product.html">AI Tools</a></li>
+        <li><a href="analytics.html">Analytics</a></li>
+        <li><a href="integration.html">Integrations</a></li>
+      </ul>
+    </li>
+    <li><a href="help.html">Help</a></li>
+  </ul>
+
+  <a href="started.html" class="btn-outline">Get It Now</a>
+</nav>
+
+  <section class="marketing-hero">
+    <h1>AI Marketing That Works Smarter</h1>
+    <p>Power your business with intelligent marketing automation, data-driven insights, and creative tools that drive measurable results.</p>
+  </section>
+
+
+  <section class="marketing-services">
+    <div class="service-card">
+      <i class="fa fa-bullhorn"></i>
+      <h3>AI Campaign Automation</h3>
+      <p>Automate and optimize campaigns effortlessly with real-time audience targeting and analytics.</p>
+    </div>
+    <div class="service-card">
+      <i class="fa fa-chart-line"></i>
+      <h3>Smart Analytics</h3>
+      <p>Track engagement, measure performance, and forecast future trends with precision AI insights.</p>
+    </div>
+    <div class="service-card">
+      <i class="fa fa-envelope-open-text"></i>
+      <h3>Personalized Messaging</h3>
+      <p>Deliver content that resonates — powered by smart algorithms and behavioral data.</p>
+    </div>
+    <div class="service-card">
+      <i class="fa fa-brain"></i>
+      <h3>AI Product Launches</h3>
+      <p>Launch and promote new digital products using predictive AI that maximizes conversions.</p>
+    </div>
+  </section>
+
+
+  <section class="marketing-insights">
+    <h2>Data That Inspires Action</h2>
+    <p>Leverage our integrated dashboard to monitor campaign success, audience growth, and ROI in real-time — all powered by AI-driven analytics that help you make better decisions.</p>
+  </section>
+
+
+  <section class="marketing-cta">
+    <h2>Ready to Automate Your Marketing?</h2>
+    <p>Join businesses worldwide that use Digital Signature to transform how they connect, convert, and grow.</p>
+    <button class="cta-btn" onclick="window.location.href='get-started.html'">Get Started Now</button>
+  </section>
+
+
+  
+<footer class="site-footer">
+   <hr class="footer-divider" />
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h2 class="footer-logo">Digital <span>Signature</span></h2>
+      <p class="footer-text">
+        Boost your business with AI tools that turn your goals into results.
+      </p>
+      <div class="footer-socials">
+        <a href="#https://www.facebook.com/profile.php?id=61582054182684"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Referral Program</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Illustrations</a></li>
+        <li><a href="#">UI Kit</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Career</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>More</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">License</a></li>
+        <li><a href="#">ChangeLog</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+
+ 
+
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Digital Signature. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
