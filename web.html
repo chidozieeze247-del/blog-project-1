@@ -5,199 +5,206 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-      <link
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+ 
+    <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-  />
-    <style>
-.webdesign-hero {
-  background: linear-gradient(rgba(15, 107, 116, 0.85), rgba(15, 107, 116, 0.85)),
-              url('./asset/images/web\ desin\ image.jpg') center/cover no-repeat;
-  color: #fff;
-  text-align: center;
-  padding: 140px 20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  position: relative;
-  height: 90vh;
-  overflow: hidden;
+    />
+<style>
 
-}
-.webdesign-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center;
-  animation: bgChange 18s infinite alternate ease-in-out, bgZoomRotate 10s infinite linear;
-  z-index: 0;
-  filter: brightness(0.8);
-  transition: all 1s ease;
-}
-.webdesign-hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(15, 107, 116, 0.6);
-  z-index: 1;
-}
-.webdesign-hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 800px;
-  padding: 20px;
-}
-.webdesign-hero h1 {
-  font-size: 2.8rem;
-  max-width: 700px;
-  margin-bottom: 15px;
-}
-.webdesign-hero p {
-  max-width: 650px;
-  margin-bottom: 25px;
-  font-size: 1.1rem;
-  opacity: 0.9;
-  margin-inline: auto;
-  
-}
 
-.hero-btn {
-  background: #fff;
-  color: #168a97;
-  padding: 12px 28px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: 600;
-  transition: all 0.3s ease;
-}
-.hero-btn:hover {
-  background: #168a97;
-  color: #fff;
-}
-.webdesign-services {
-  padding: 100px 8%;
-  background: #f9fafb;
-  text-align: center;
-}
 
-.section-title {
-  font-size: 2rem;
-  color: #168a97;
-  margin-bottom: 10px;
-}
 
-.section-subtitle {
-  color: #666;
-  margin-bottom: 50px;
-}
+  .webdesign-hero {
+    background: linear-gradient(rgba(15, 107, 116, 0.85), rgba(15, 107, 116, 0.85)),
+    url('./asset/images/web\ desin\ image.jpg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 140px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    height: 100%;
+    overflow: hidden;
 
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 30px;
-}
-
-.service-card {
-  background: #fff;
-  border-radius: 20px;
-  padding: 40px 25px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.service-card i {
-  font-size: 2rem;
-  color: #168a97;
-  margin-bottom: 20px;
-}
-.service-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
-
-}
-.webdesign-cta {
-  background: linear-gradient(to right, #168a97, #0f6b74);
-  color: #fff;
-  text-align: center;
-  padding: 80px 20px;
-}
-
-.webdesign-cta h2 {
-  font-size: 2rem;
-  margin-bottom: 10px;
-}
-
-.cta-btn {
-  background: #fff;
-  color: #168a97;
-  padding: 12px 28px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: 600;
-  display: inline-block;
-  margin-top: 20px;
-  transition: all 0.3s ease;
-}
-.cta-btn:hover {
-  background: transparent;
-  color: #fff;
-  border: 2px solid #fff;
-}
-.fade-in {
-  opacity: 0;
-  transform: translateY(40px);
-  animation: fadeUp 0.8s ease forwards;
-}
-
-.fade-in.delay-1 { animation-delay: 0.2s; }
-.fade-in.delay-2 { animation-delay: 0.4s; }
-.fade-in.delay-3 { animation-delay: 0.6s; }
-.fade-in.delay-4 { animation-delay: 0.8s; }
-.fade-in.delay-5 { animation-delay: 1s; }
-
-@keyframes fadeUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
   }
-}
-@keyframes bgChange {
-  0% {
-    background-image: url('./asset/images/web\ desin\ 1.jpg');
+  .webdesign-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    animation: bgChange 18s infinite alternate ease-in-out, bgZoomRotate 10s infinite linear;
+    z-index: 0;
+    filter: brightness(0.8);
+    transition: all 1s ease;
   }
-  33% {
-    background-image: url('./asset/images/web\ design\ 2.jpg');
+  .webdesign-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 107, 116, 0.6);
+    z-index: 1;
   }
-  66% {
-    background-image: url('./asset/images/web\ design\ 3.jpg');
+  .webdesign-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 20px;
   }
-  100% {
-    background-image: url('./asset/images/web\ design\ 4.jpg');
+  .webdesign-hero h1 {
+    font-size: 2.8rem;
+    max-width: 700px;
+    margin-bottom: 15px;
   }
-}
+  .webdesign-hero p {
+    max-width: 650px;
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-inline: auto;
+    
+  }
+
+  .hero-btn {
+    background: #fff;
+    color: #168a97;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  .hero-btn:hover {
+    background: #168a97;
+    color: #fff;
+  }
+  .webdesign-services {
+    padding: 100px 8%;
+    background: #f9fafb;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: 2rem;
+    color: #168a97;
+    margin-bottom: 10px;
+  }
+
+  .section-subtitle {
+    color: #666;
+    margin-bottom: 50px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+
+  .service-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .service-card i {
+    font-size: 2rem;
+    color: #168a97;
+    margin-bottom: 20px;
+  }
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+
+  }
+  .webdesign-cta {
+    background: linear-gradient(to right, #168a97, #0f6b74);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+  }
+
+  .webdesign-cta h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .cta-btn {
+    background: #fff;
+    color: #168a97;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+  }
+  .cta-btn:hover {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+  }
+  .fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.8s ease forwards;
+  }
+
+  .fade-in.delay-1 { animation-delay: 0.2s; }
+  .fade-in.delay-2 { animation-delay: 0.4s; }
+  .fade-in.delay-3 { animation-delay: 0.6s; }
+  .fade-in.delay-4 { animation-delay: 0.8s; }
+  .fade-in.delay-5 { animation-delay: 1s; }
+
+  @keyframes fadeUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes bgChange {
+    0% {
+      background-image: url('./asset/images/web\ desin\ 1.jpg');
+    }
+    33% {
+      background-image: url('./asset/images/web\ design\ 2.jpg');
+    }
+    66% {
+      background-image: url('./asset/images/web\ design\ 3.jpg');
+    }
+    100% {
+      background-image: url('./asset/images/web\ design\ 4.jpg');
+    }
+  }
 
 
-@keyframes bgZoomRotate {
-  0% {
-    transform: scale(1) rotate(0deg);
+  @keyframes bgZoomRotate {
+    0% {
+      transform: scale(1) rotate(0deg);
+    }
+    50% {
+      transform: scale(1.05) rotate(1deg);
+    }
+    100% {
+      transform: scale(1) rotate(-1deg);
+    }
   }
-  50% {
-    transform: scale(1.05) rotate(1deg);
-  }
-  100% {
-    transform: scale(1) rotate(-1deg);
-  }
-}
 
-    </style>
+</style>
 </head>
 <body>
-  <header>
-    <nav class="navbar">
+
+
+<!-- NAVBAR ONLY -->
+<nav class="navbar">
   <div class="logo">Digital <span>Signature</span></div>
 
- 
   <div class="menu-toggle" id="menu-toggle">
     <i class="fa fa-bars"></i>
   </div>
@@ -206,19 +213,11 @@
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
     <li class="dropdown">
-      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <a href="">Services <i class="fa fa-chevron-down"></i></a>
       <ul class="dropdown-menu">
         <li><a href="web.html">Web Design</a></li>
         <li><a href="marketing.html">Marketing</a></li>
         <li><a href="seo.html">SEO</a></li>
-      </ul>
-    </li>
-    <li class="dropdown">
-      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
-      <ul class="dropdown-menu">
-        <li><a href="products.html">AI Tools</a></li>
-        <li><a href="analytics.html">Analytics</a></li>
-        <li><a href="integration.html">Integrations</a></li>
       </ul>
     </li>
     <li><a href="help.html">Help</a></li>
@@ -226,8 +225,6 @@
 
   <a href="started.html" class="btn-outline">Get It Now</a>
 </nav>
-
-  </header>
 
 <section class="webdesign-hero">
   <div class="webdesign-hero-content">
@@ -362,5 +359,31 @@
   </div>
 </footer>
 
+
+<script>
+
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    menuToggle.innerHTML = navLinks.classList.contains('active')
+      ? '<i class="fa fa-times"></i>'
+      : '<i class="fa fa-bars"></i>';
+  });
+
+  const dropdowns = document.querySelectorAll('.dropdown > a');
+  dropdowns.forEach(link => {
+    link.addEventListener('click', e => {
+      if (window.innerWidth <= 900) {
+        e.preventDefault();
+        console.log(e.preventDefault)
+        const parent = link.parentElement;
+        parent.classList.toggle('open');
+      }
+    });
+  });
+
+</script>
 </body>
 </html>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI Tools - Digital Signature</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
   <style>
@@ -245,7 +245,7 @@
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
     <li class="dropdown">
-      <a href="services.html">Services <i class="fa fa-chevron-down"></i></a>
+      <a href="">Services <i class="fa fa-chevron-down"></i></a>
       <ul class="dropdown-menu">
         <li><a href="web.html">Web Design</a></li>
         <li><a href="marketing.html">Marketing</a></li>
@@ -253,9 +253,9 @@
       </ul>
     </li>
     <li class="dropdown">
-      <a href="products.html">Products<i class="fa fa-chevron-down"></i></a>
+      <a href="">Products<i class="fa fa-chevron-down"></i></a>
       <ul class="dropdown-menu">
-        <li><a href="products.html">AI Tools</a></li>
+        <li><a href="AItools.html">AI Tools</a></li>
         <li><a href="analytics.html">Analytics</a></li>
         <li><a href="integration.html">Integrations</a></li>
       </ul>
@@ -390,5 +390,29 @@
     <p>&copy; 2025 Digital Signature. All rights reserved.</p>
   </div>
 </footer>
+
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    menuToggle.innerHTML = navLinks.classList.contains('active')
+      ? '<i class="fa fa-times"></i>'
+      : '<i class="fa fa-bars"></i>';
+  });
+
+  const dropdowns = document.querySelectorAll('.dropdown > a');
+  dropdowns.forEach(link => {
+    link.addEventListener('click', e => {
+      if (window.innerWidth <= 900) {
+        e.preventDefault();
+        console.log(e.preventDefault)
+        const parent = link.parentElement;
+        parent.classList.toggle('open');
+      }
+    });
+  });
+</script>
 </body>
 </html>
