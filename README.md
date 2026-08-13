@@ -1,1 +1,1 @@
-A modern frontend landing site for an AI-powered digital services brand, focused on marketing, product promotion, and user conversion.
+A high-converting, modern frontend landing page for an AI-powered digital services brand called Digital Signature. The design must be hyper-clean, immersive, and optimized for marketing, product promotion, and seamless user conversion.
